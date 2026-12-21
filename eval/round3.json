@@ -1,0 +1,7 @@
+[
+  ["Slack", "A colleague wants to move your team meeting to 8:30. You would prefer 9:30 because the train you normally take arrives at 8:27. Ask if that works for everyone."],
+  ["GitHub issue", "Write a title and body for a JS library bug. You compared 2.4 and 2.5. On 2.5, normalize('C++') gives 'C' instead of 'C++', which 2.4 returns. You don’t know whether other symbols are affected."],
+  ["Reddit", "Someone asks if they need to book a bicycle reservation on their train. On your last trip the regional train only required a €6 bike ticket, whereas the intercity train required a separate reservation as well. You don’t know which train they’re taking."],
+  ["Newsletter", "A reader asks whether you would buy a dedicated e-reader just for traveling. You probably wouldn’t since you already take a tablet on trips. The one thing you really like about your partner’s e-reader is being able to read outside in direct sunlight."],
+  ["Short post", "Write a dry, funny post. You spent half an hour trying to figure out why an audiobook was playing too fast. The narrator was fine. You had set playback to 1.5× for a podcast the previous night."]
+]

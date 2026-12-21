@@ -1,0 +1,5 @@
+[
+  ["Scheduling", "Reply in Slack to a suggestion to start dinner at 18:00. Your flight lands at 17:40 and the restaurant is 45 minutes from the airport. Suggest 19:00 instead."],
+  ["Review", "Reply to a colleague who wants to merge a change today. You agree with the change, but the mobile app still uses the old URL and its update is awaiting approval. Suggest keeping both URLs until the update is available."],
+  ["Quick update", "Write a Slack update. You expected to finish migrating the docs this morning, but 28 internal links still point to the old site. You plan to fix them after lunch. The new site is already public."]
+]

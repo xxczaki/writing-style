@@ -1,0 +1,8 @@
+[
+  ["GitHub issue", "Write a title and body for a JS library issue. In 5.1.0, slugify('Łódź') returns 'odz'. In 5.0.0 it returns 'lodz', which you expect. You tried only these two versions."],
+  ["Slack", "Reply to someone suggesting automatic deletion of unused test accounts after 30 days. You like the idea but sometimes use one account for a quarterly demo. Suggest 120 days and ask if anyone needs longer."],
+  ["Short post", "Write a funny post about waiting 20 minutes for a bus before realizing you were standing next to an ad for the bus stop app. The actual stop was across the street."],
+  ["Reddit", "Someone asks whether a city’s 24-hour transit ticket is worth it. It costs €9 and single tickets cost €3.20. You usually walk back from the center, but on rainy days you take the tram both ways and often go out again in the evening. Reply from experience."],
+  ["LinkedIn", "You just gave your first conference talk, on a small open source tool you wrote five years ago. You almost didn’t submit it because you thought nobody still used the tool. Two people showed you their plugins afterwards. Thank Mia for convincing you to submit."],
+  ["Opinion", "Write a short newsletter paragraph. A reader asks if you would pay €15 a month for a news site just to avoid ads. Probably not, but you already pay that for one paper because it still sends reporters to local council meetings. You would miss that coverage."]
+]

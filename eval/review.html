@@ -1,0 +1,84 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which would you send?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,#242628);font:15px/1.5 var(--font-sans,system-ui)}
+main{max-width:780px;margin:auto}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+small{font-size:13px;color:var(--muted-foreground,#717579)}
+h2,p{margin:6px 0 12px}
+h2{font-size:19px}
+article,textarea,button{border:1px solid var(--border,#bbb);border-radius:10px;background:transparent;color:inherit;font:inherit}
+article{padding:12px 14px;margin:10px 0;white-space:pre-wrap}
+article b{margin-right:12px;color:var(--muted-foreground,#717579)}
+button{cursor:pointer;padding:6px 12px;font-size:14px}
+button:hover,button[aria-pressed=true]{background:var(--secondary,#e2e8ef);color:var(--secondary-foreground,#222)}
+button:disabled{opacity:.45;cursor:default}
+textarea{width:100%;margin:12px 0;padding:10px;display:block}
+nav{justify-content:flex-start}
+progress{accent-color:var(--foreground,#445);width:120px}
+[hidden]{display:none}
+</style>
+<main>
+<header><small id="count"></small><progress></progress></header>
+<h2></h2><p id="brief"></p>
+<section></section>
+<strong>Which drafts sound like you?</strong>
+<br><small>Choose “Both” if either works, even if you have a favorite.</small><nav></nav>
+<textarea rows="2" placeholder="Optional – what would you change?" aria-label="Edits"></textarea>
+<footer><button id="back">Back</button><button id="next">Next →</button></footer>
+</main>
+<script>
+const compareVersions = /*VERSIONS*/
+const all = /*DATA*/
+const items = all.filter(x => x.options[0].trim() !== x.options[1].trim())
+const identical = all.length - items.length
+const get = s => document.querySelector(s)
+const labels = ['A','B','Both','Neither']
+let i = 0
+function draw() {
+  const item = items[i]
+  get('#count').textContent = 'Drafts ' + (i+1) + ' / ' + items.length
+  get('progress').max = items.length
+  get('progress').value = items.filter(x => x.vote != null).length
+  get('h2').textContent = item.title
+  get('#brief').textContent = item.brief
+  get('section').replaceChildren()
+  item.options.forEach((text,j) => {
+    const box = document.createElement('article')
+    const tag = document.createElement('b')
+    tag.textContent = labels[j]
+    box.append(tag, text)
+    get('section').append(box)
+  })
+  get('nav').replaceChildren()
+  labels.forEach((label,j) => {
+    const b = document.createElement('button')
+    b.textContent = j < 2 ? label + " only" : label
+    b.setAttribute('aria-pressed', item.vote === j)
+    b.onclick = () => { item.vote = j; draw() }
+    get('nav').append(b)
+  })
+  get('textarea').value = item.note || ''
+  get('#back').disabled = i === 0
+  get('#next').disabled = item.vote == null
+  get('#next').textContent = i === items.length - 1 ? 'Reveal results' : 'Next →'
+}
+get('textarea').oninput = e => { items[i].note = e.target.value }
+get('#back').onclick = () => { i--; draw() }
+get('#next').onclick = () => {
+  if (++i < items.length) { draw(); return }
+  reveal()
+}
+function reveal() {
+  const score = j => items.filter(x => x.vote === (x.styled ^ j)).length
+  const report = items.map(x => x.title + ' – ' + labels[x.vote] + (compareVersions ? ' (revised ' : ' (skill ') + labels[x.styled] + ')' + (x.note ? ' – ' + x.note : '')).join('\n')
+  get('main').innerHTML = '<h2>Your preferences</h2><p></p><small>Copy these notes back into the chat to refine the skill. Nothing is sent or saved automatically.</small><textarea rows="11" aria-label="Feedback"></textarea>'
+  get('p').textContent = (compareVersions ? 'Revised only ' : 'With skill only ') + score(0) + (compareVersions ? ' · Previous only ' : ' · Without skill only ') + score(1) + ' · Both ' + items.filter(x => x.vote === 2).length + ' · Neither ' + items.filter(x => x.vote === 3).length + ' · Identical pairs skipped ' + identical
+  get('textarea').value = report
+  get('textarea').onclick = e => e.target.select()
+}
+if (items.length) { draw() } else { reveal() }
+</script>

@@ -1,0 +1,30 @@
+[
+  [
+    "Slack reply",
+    "A colleague suggests making a new export format the default. You like the format, but your own script reads the current CSV by column position. Suggest keeping CSV as the default for now and ask if anyone knows how many people use the new format."
+  ],
+  [
+    "GitHub issue",
+    "Report a bug to a library maintainer. On version 3.2.0, formatDuration(59.6) returns \"0:60\" instead of \"1:00\". It worked in 3.1.0. You only tested these two versions. Include a title."
+  ],
+  [
+    "Review comment",
+    "Respond to a PR introducing a setting called 'Hide archived projects'. It currently also hides projects you've muted. You think the two are unrelated and want muted projects to stay visible. A muted project can still be active."
+  ],
+  [
+    "Short post",
+    "Write a social post about spending two hours debugging a flaky test. You eventually realized your laptop was still set to Tokyo time after a trip. The test assumes the machine is in Berlin. No advice."
+  ],
+  [
+    "Blog opening",
+    "Open a personal blog post about whether a rail pass was worth it. You paid €299 and took 14 trips last year. The same tickets at the prices you recorded would have cost €412. Three of the trips were ones you only took because you had the pass. You don't have a breakdown for those. Write up to 100 words."
+  ],
+  [
+    "Light edit",
+    "Polish this Slack message only where needed. Keep the joke and the uncertainty. 'Nice, I think that’s the first time I’ve seen the import finish before my coffee did :) Any chance this also fixes the timeout on larger files or am I being overly optimistic here?'"
+  ],
+  [
+    "Opinion piece",
+    "Write two short paragraphs for a newsletter. A friend argues that publishing conference talks online makes buying a ticket pointless. You agree if the only goal is to watch the talks. You mostly go to catch up with people you otherwise see once a year, but wouldn’t pay €600 for that alone. You think the organizers should publish the videos."
+  ]
+]
