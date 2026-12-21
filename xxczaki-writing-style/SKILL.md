@@ -1,5 +1,5 @@
 ---
-name: xxczaki-style
+name: xxczaki-writing-style
 description: Draft or lightly edit English writing in Antoni Kępiński’s voice when asked to write as Antoni, xxczaki, or in his personal style. For messages, reviews, issues, proposals, applications, posts, and essays.
 ---
 

@@ -1,6 +1,6 @@
 # Comparing drafts
 
-Give two fresh chats the same [prompts](cases.json) and model settings. Use the [skill](../xxczaki-style/SKILL.md) in only one chat. Ask each for a JSON array with one draft per prompt, in order.
+Give two fresh chats the same [prompts](cases.json) and model settings. Use the [skill](../xxczaki-writing-style/SKILL.md) in only one chat. Ask each for a JSON array with one draft per prompt, in order.
 
 From the repository root, run `mkdir -p runs` and save the drafts as `runs/plain.json` and `runs/styled.json`. Run `node eval/build.mjs`, then open `runs/review.html` locally. Copy your feedback before closing the page.
 
