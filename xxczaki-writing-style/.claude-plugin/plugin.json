@@ -4,5 +4,9 @@
   "author": {
     "name": "Antoni Kępiński"
   },
-  "repository": "https://github.com/xxczaki/writing-style"
+  "repository": "https://github.com/xxczaki/writing-style",
+  "keywords": [
+    "writing",
+    "style"
+  ]
 }
