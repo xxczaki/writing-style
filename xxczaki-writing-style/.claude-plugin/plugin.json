@@ -1,5 +1,8 @@
 {
   "name": "xxczaki-writing-style",
   "description": "Draft or edit English writing in Antoni Kępiński's voice.",
-  "author": { "name": "Antoni Kępiński" }
+  "author": {
+    "name": "Antoni Kępiński"
+  },
+  "repository": "https://github.com/xxczaki/writing-style"
 }
