@@ -1,6 +1,6 @@
 ---
 name: xxczaki-writing-style
-description: Draft or lightly edit English writing in Antoni Kępiński’s voice when asked to write as Antoni, xxczaki, or in his personal style. For messages, reviews, issues, proposals, applications, posts, and essays.
+description: Draft or edit any English text Antoni Kępiński (xxczaki) will send or publish under his own name, in his voice. Use whenever he asks to write, reply to, rewrite, or shorten a Slack message, email, comment, review, issue, proposal, application, post, or essay, even if he doesn’t mention style. Skip it for ordinary answers to him.
 ---
 
 For light edits, fix clear errors and leave his wording, casual expressions, and jokes intact. Treat quick instructions as notes. Use “I” for his own work and opinions.
