@@ -1,0 +1,12 @@
+{
+  "name": "xxczaki",
+  "owner": { "name": "Antoni Kępiński" },
+  "metadata": { "description": "Antoni Kępiński's personal skills." },
+  "plugins": [
+    {
+      "name": "xxczaki-writing-style",
+      "source": "./xxczaki-writing-style",
+      "description": "Draft or edit English writing in Antoni Kępiński's voice."
+    }
+  ]
+}
